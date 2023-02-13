@@ -1,4 +1,4 @@
-To add custom songs, all you need to do is make a folder for your weeks in `./music/` with the songs in it
+To add custom songs, all you need to do is make a folder for your weeks in `./songs/` with the songs in it
 
 (MUSIC EXAMPLE) 
 ```lua
