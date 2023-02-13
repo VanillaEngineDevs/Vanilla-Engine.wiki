@@ -24,14 +24,24 @@ What goes in the bracket over “idle”?
 
 This does
 ```
-    ["down"] = {start = 1, stop = 7, speed = 24, offsetX = 0, offsetY = 0},
-    ["left"] = {start = 8, stop = 8, speed = 24, offsetX = 0, offsetY = 0},
-    ["right"] = {start = 9, stop = 27, speed = 24, offsetX = 0, offsetY = 0},
-    ["up"] = {start = 28, stop = 32, speed = 24, offsetX = 0, offsetY = 0},
+    ["singDOWN"] = {start = 1, stop = 7, speed = 24, offsetX = 0, offsetY = 0},
+    ["singLEFT"] = {start = 8, stop = 8, speed = 24, offsetX = 0, offsetY = 0},
+    ["singRIGHT"] = {start = 9, stop = 27, speed = 24, offsetX = 0, offsetY = 0},
+    ["singUP"] = {start = 28, stop = 32, speed = 24, offsetX = 0, offsetY = 0},
     ["idle"] = {start = 33, stop = 45, speed = 24, offsetX = 0, offsetY = 0}
 ```
 (To get offsets use the sprite debugger when pressing 7 in FNFR)
 (Change start and end according to notes)
+
+after that, if the sprite is a character, make sure to add the following code after the animations table
+
+```lua
+{
+    isCharacter = true,
+    sing_duration = 4
+}
+```
+To get the sing_duration, simply look at the games source code or the characters json file
 
 To draw the character in the week then do 
 
