@@ -25,7 +25,7 @@ else
 end
 ```
 
-For dialogue.addSpeaker, the arguments go in this order, speaker, file, x, y, sizeX, sizeY, isSprite, replayAnim
+For dialogue.addSpeaker, the arguments go in this order: speaker, file, x, y, sizeX, sizeY, isSprite, replayAnim
 dialogue.addSpeakerBox is the same thing
 
 Somewhere in the update function, put the following code in it
