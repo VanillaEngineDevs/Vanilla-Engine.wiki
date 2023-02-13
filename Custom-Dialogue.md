@@ -4,7 +4,7 @@ Here is some example code from week6
 
 ```lua
 weeks:generateNotes("data/week6/senpai/senpai" .. difficulty .. ".json")
-dialogue.set("data/week6/senpai/senpaiDialogue.txt", true)
+dialogue.set("data/week6/senpai/senpaiDialogue.txt")
 
 if storyMode and not died then
 	dialogue.addSpeaker("dad", love.filesystem.load("sprites/week6/senpaiPortrait.lua")(), 650, 375, 6, 6, true)
